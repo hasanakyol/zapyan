@@ -50,8 +50,8 @@ Before you begin, ensure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/zapyan-firecrawl.git
-   cd zapyan-firecrawl
+   git clone https://github.com/hasanakyol/zapyan.git
+   cd zapyan
    ```
 
 2. **Install dependencies**
@@ -122,7 +122,7 @@ Before you begin, ensure you have the following installed:
 ## 🏗️ Project Structure
 
 ```
-zapyan-firecrawl/
+zapyan/
 ├── src/
 │   ├── app/
 │   │   ├── api/
@@ -199,8 +199,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/zapyan-firecrawl/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/zapyan-firecrawl/discussions)
+- **Issues**: [GitHub Issues](https://github.com/hasanakyol/zapyan/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/hasanakyol/zapyan/discussions)
 - **Email**: support@zapyan.com
 
 ---
